@@ -48,8 +48,10 @@ they are related, but none automatically establishes the next.
   minutes say that financial-institution trustee clauses guaranteeing
   principal or fixed returns are invalid, while fault-based damages
   remain possible; this is not a blanket invalidation of every
-  third-party guarantee. Enforcement depends on the documents and
-  facts. [1–2]
+  third-party guarantee. In a settlor's claim for losses based on
+  alleged failure of diligence, paragraph 94 places on the trustee the
+  burden of proving it performed its duties. Enforcement depends on
+  the documents, standing and facts. [1–2]
 
 • An actual trust loan is ordinarily a borrowing of the legal entity
   that owes it, even if the lender is a trust rather than a bank; it
@@ -176,7 +178,7 @@ Sources (Chinese unless indicated):
     25, 34 and 49:
     https://www.nfra.gov.cn/cbircweb/download/downloadPdf?docId=879933&itemId=927&zcfg=0
 [2] Supreme People's Court, National Courts Civil and Commercial Trial
-    Work Conference Minutes (14 November 2019), paras. 92–93:
+    Work Conference Minutes (14 November 2019), paras. 92 and 94:
     https://www.court.gov.cn/zixun/xiangqing/199691.html
 [3] Caixin, 保利员工内部代持认购 地产信托退出求解 (15 December 2026;
     may be paywalled):
