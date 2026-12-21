@@ -1,0 +1,155 @@
+Subject: China trust products — legal recourse, SOE exposures and credit implications
+
+Hi all,
+
+We have looked into Chinese trust products, including local government
+financing vehicle (LGFV, or 城投) and state-owned enterprise (SOE)
+exposures. Our takeaways are below. The key distinction is between a
+trust product's failure to distribute on schedule, a default by its
+underlying borrower and a default under that borrower's other debt:
+they are related, but none automatically establishes the next.
+
+• The trust is normally a pass-through investment, not a deposit or a
+  direct bond of the company whose project it finances. Investors own
+  beneficial interests; the licensed trust company is the trustee and
+  manages separate trust property. The trust may hold a loan, bonds,
+  equity, receivables or other assets. Those assets include contractual
+  claims against obligors and guarantors, not just the project itself.
+  State ownership, a project name or a sponsor relationship is not, by
+  itself, a guarantee by the SOE parent or the local government. [1]
+
+• If an amount that is actually due is unpaid after any applicable
+  grace period, there may be a payment default at the relevant product
+  or underlying-obligation level. A validly authorised extension can
+  change that timetable; a proposed extension is not necessarily an
+  effective amendment. The trust documents, notice and voting rules,
+  relevant financing documents and the status before and after the
+  amendment all matter. An investment loss or shortfall against a
+  *projected* return is not necessarily a breach of a promise to pay.
+  Even a genuine default does not establish insolvency or final loss:
+  recovery may come later, in instalments or after enforcement.
+
+• Investors' ordinary distributions are limited to trust property, but
+  that does not mean recovery is confined to selling the original
+  project asset. The trustee can pursue the trust's loan, repurchase,
+  guarantee and security rights against the parties legally bound by
+  them, subject to their terms, validity, priority and recoverability.
+  A parent is not liable merely because it owns the borrower; a valid
+  parent guarantee or other obligation may change the answer. Where a
+  trustee breaches its duties and causes loss, beneficiaries may also
+  have a claim against the trustee itself. Trust Law Articles 20–22,
+  25, 34 and 49 address information, trustee duties, remedies and
+  beneficiary rights. The Supreme People's Court's 2019 conference
+  minutes say that financial-institution trustee clauses guaranteeing
+  principal or fixed returns are invalid, while fault-based damages
+  remain possible; this is not a blanket invalidation of every
+  third-party guarantee. Enforcement depends on the documents and
+  facts. [1–2]
+
+• An actual trust loan is ordinarily a borrowing of the legal entity
+  that owes it, even if the lender is a trust rather than a bank; it
+  should not be assumed to disappear from its balance sheet. The
+  specific liability line, consolidation, guarantees and disclosures
+  require review of the financial statements and transaction terms.
+  Equity, genuine asset sales and contingent guarantees may be treated
+  differently from loans: legal form alone is not decisive. A parent's
+  separate accounts are not the same as consolidated accounts.
+
+• Cross-default is contractual, not automatic. Review the *other*
+  bond or loan's definition of relevant indebtedness, covered obligors
+  and subsidiaries, minimum amount, grace period, exclusions, waiver
+  and amendment provisions, and whether it requires non-payment or
+  actual acceleration. A trust distribution delay may not be a missed
+  payment by the bond issuer at all; conversely, an unpaid trust loan
+  may qualify if the clause reaches it. Even where triggered, check
+  notice and acceleration mechanics: an event of default does not
+  invariably make all other debt immediately due.
+
+For orientation, the simplified flows are:
+
+  Investors -- subscription --> Trust company as trustee
+      ^                              |
+      | distributions                | trust property: e.g. loan
+      +------------------------------|----------> SOE/LGFV borrower
+                                     |             |
+                                     +<-- debt service / enforcement
+                                           against borrower, collateral
+                                           and any valid guarantor
+
+  Bank -- loan --------------------> borrower -- repayment --> bank
+  Bond investors -- subscription --> issuer   -- debt service --> holders
+
+The trustee acts for the trust; it is not necessarily the project
+borrower. The bank and bond lines are comparisons, not evidence that
+the same company is party to all three instruments.
+
+**Experience and current examples.** Product-level distress is real,
+but names and roles matter:
+
+• Poly: Caixin reported on 15 December 2026 that employees invested
+  through internal nominees in Minsheng Trust's Zhicheng No. 322
+  (至诚322号) real-estate trust. Originally due in April 2025, it was
+  extended twice; after the second extension expired on 31 October
+  2026, employees had received distributions equivalent to roughly
+  60% of paid-in principal. Caixin reported a sixth distribution of
+  over RMB200m by 15 December, taking cumulative distributions to
+  nearly 83% of paid-in principal. That percentage is distributions
+  relative to principal, not proof of the outstanding legal claim or
+  the final recovery. This is a Poly-system employee investment
+  product; the report alone does not establish that Poly Developments
+  itself is the borrower or guarantor, that its public bonds defaulted,
+  or who legally owes the residual amount. Obtain the trust and project
+  documents before drawing those conclusions. [3]
+
+• Yunnan Trust's Yun Yong (云涌) series: a November 2026 report says
+  the supply-chain trusts have been overdue since the 2019 Chengxing
+  fraud, involving allegedly fabricated receivables, and describes
+  ongoing litigation and extensions. This is an example of a trust
+  company's product problem, not evidence that an SOE or LGFV borrower
+  defaulted: identify the trustee separately from the underlying
+  financing parties. The report does not establish ultimate recovery.
+  [4]
+
+• LGFVs more broadly: a February 2026 broker research note counted 23
+  non-standard financing risk events in 2025, excluding commercial
+  paper, largely unpaid principal or interest, with concentration in
+  Shandong and Yunnan. This is a broader non-standard financing
+  category, not a count of trust defaults, and is not a current list of
+  named defaulting SOE trust borrowers. We would not extrapolate it
+  into one. [5]
+
+For any specific credit, we would request the trust agreement and
+extension notices/voting record; underlying financing, security and
+guarantee documents; repayment history and latest trustee report; the
+borrower's and parent's audited accounts; and the precise bond/loan
+terms. Map each legal entity, obligor and covered subsidiary, then
+check amounts, dates, collateral ranking, waivers and any litigation.
+Investors can request information from the trustee, review the
+beneficiary-meeting and complaint process, and consider Chinese counsel
+for preservation, enforcement or a trustee-duty claim; standing and
+limitation periods depend on the claim and facts.
+
+This is a preliminary research note as at 21 December 2026, not a
+legal opinion. The Poly figure is a reported snapshot, not a verified
+current balance. Public reporting is incomplete; further named SOE/LGFV
+trust exposures require product-level confirmation. We have not
+independently reviewed the private product documentation.
+
+Sources (Chinese unless indicated):
+[1] China Trust Law, regulator-hosted text, particularly Arts. 20–22,
+    25, 34 and 49:
+    https://www.nfra.gov.cn/cbircweb/download/downloadPdf?docId=879933&itemId=927&zcfg=0
+[2] Supreme People's Court, National Courts Civil and Commercial Trial
+    Work Conference Minutes (14 November 2019), paras. 92–93:
+    https://www.court.gov.cn/zixun/xiangqing/199691.html
+[3] Caixin, 保利员工内部代持认购 地产信托退出求解 (15 December 2026;
+    may be paywalled):
+    https://www.caixin.com/2026-12-15/102515823.html
+[4] Sina Finance, 逾期七年！云南信托云涌产品陷兑付僵局
+    (29 November 2026):
+    https://finance.sina.com.cn/money/bank/gsdt/2026-11-29/doc-inkamesa4026659.shtml
+[5] Broker research note, 2025年城投非标融资及信用舆情数据全览
+    (2 February 2026):
+    https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/823371067324/index.phtml
+
+Best,
