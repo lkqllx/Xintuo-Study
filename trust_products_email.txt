@@ -16,7 +16,12 @@ they are related, but none automatically establishes the next.
   equity, receivables or other assets. Those assets include contractual
   claims against obligors and guarantors, not just the project itself.
   State ownership, a project name or a sponsor relationship is not, by
-  itself, a guarantee by the SOE parent or the local government. [1]
+  itself, a guarantee by the SOE parent or the local government. The
+  2025 Trust Company Management Measures regulate trust business and
+  distinguish asset-management, asset-service and charitable trusts;
+  check the applicable rules and transitional provisions for each
+  product rather than assuming a legacy financing structure could be
+  newly issued on the same terms today. [1, 12]
 
 • If an amount that is actually due is unpaid after any applicable
   grace period, there may be a payment default at the relevant product
@@ -25,7 +30,7 @@ they are related, but none automatically establishes the next.
   effective amendment. The trust documents, notice and voting rules,
   relevant financing documents and the status before and after the
   amendment all matter. An investment loss or shortfall against a
-  *projected* return is not necessarily a breach of a promise to pay.
+  projected return is not necessarily a breach of a promise to pay.
   Even a genuine default does not establish insolvency or final loss:
   recovery may come later, in instalments or after enforcement.
 
@@ -53,9 +58,11 @@ they are related, but none automatically establishes the next.
   require review of the financial statements and transaction terms.
   Equity, genuine asset sales and contingent guarantees may be treated
   differently from loans: legal form alone is not decisive. A parent's
-  separate accounts are not the same as consolidated accounts.
+  separate accounts are not the same as consolidated accounts. China's
+  Accounting Standard No. 22 addresses recognition and measurement of
+  financial liabilities. [13]
 
-• Cross-default is contractual, not automatic. Review the *other*
+• Cross-default is contractual, not automatic. Review the other
   bond or loan's definition of relevant indebtedness, covered obligors
   and subsidiaries, minimum amount, grace period, exclusions, waiver
   and amendment provisions, and whether it requires non-payment or
@@ -67,14 +74,12 @@ they are related, but none automatically establishes the next.
 
 For orientation, the simplified flows are:
 
-  Investors -- subscription --> Trust company as trustee
-      ^                              |
-      | distributions                | trust property: e.g. loan
-      +------------------------------|----------> SOE/LGFV borrower
-                                     |             |
-                                     +<-- debt service / enforcement
-                                           against borrower, collateral
-                                           and any valid guarantor
+  Investors -- subscription --> Trust property (managed by trustee)
+  Investors <-- distributions -- Trust property
+  Trust property -- trust loan --> SOE/LGFV borrower
+  Trust property <-- loan payments -- SOE/LGFV borrower
+  Trustee on behalf of trust -- claims --> borrower, collateral and
+                                           any valid guarantor
 
   Bank -- loan --------------------> borrower -- repayment --> bank
   Bond investors -- subscription --> issuer   -- debt service --> holders
@@ -106,17 +111,22 @@ names and roles matter:
   payments on its subsidiary Minmetals Trust's Hengxin Guoxing 636,
   657 and 659 products. Contemporary reporting linked them to Kunming
   financing platforms as borrowers or guarantors and put the combined
-  product scale at approximately RMB650m. This establishes a
-  historical issue, not today's outstanding amount or a default by
-  Minmetals Capital or the local government. [7–8]
+  product scale at approximately RMB650m. For No. 636, the reported
+  borrower was 昆明交投城市投资发展集团有限公司 and the guarantor was
+  昆明市交通投资有限责任公司. This establishes a historical issue, not
+  today's outstanding amount or a default by Minmetals Capital or the
+  local government. [7–8]
 
 • Xi'an: a May 2026 press report, citing a person familiar with the
   matter, said Shandong Trust's City Development No. 124
   (城市发展124号), which financed Xi'an City Wall Investment, was
   extended by a beneficiary vote in 2024 and missed a revised May 2025
-  payment. We have not located the underlying notice or verified its
-  current resolution; this is a reported exposure, not a confirmed
-  current unpaid balance. [9]
+  payment. The report says the first-quarter 2026 trustee report showed
+  product size of RMB148.2m, with no principal settlement recorded; a
+  WeChat-account archive repeats the report, not necessarily
+  independently. We have not accessed the underlying notice or verified
+  the current resolution; this is not a confirmed current unpaid
+  balance. [9–10]
 
 • Yunnan Trust's Yun Yong (云涌) series: a November 2026 report says
   the supply-chain trusts have been overdue since the 2019 Chengxing
@@ -126,6 +136,11 @@ names and roles matter:
   defaulted: identify the trustee separately from the underlying
   financing parties. The report does not establish ultimate recovery.
   [4]
+
+• For wider historical context, English-language reporting described
+  missed payments on Zhongrong Trust products in 2023 amid its
+  substantial real-estate exposure. That is another trustee/product
+  example, not evidence that the underlying borrowers were SOEs. [11]
 
 • LGFVs more broadly: a February 2026 broker research note counted 23
   non-standard financing risk events in 2025, excluding commercial
@@ -153,8 +168,8 @@ trust exposures require product-level confirmation. We have not
 independently reviewed the private product documentation. Direct access
 to the source pages was unavailable in this environment, so the public
 sources below were assessed through indexed excerpts; their complete
-texts should be checked before reliance. We did not identify a
-verifiable relevant WeChat public-account article.
+texts should be checked before reliance. The WeChat-account reference is
+an indexed third-party archive, not a verified original WeChat page.
 
 Sources (Chinese unless indicated):
 [1] China Trust Law, regulator-hosted text, particularly Arts. 20–22,
@@ -180,5 +195,17 @@ Sources (Chinese unless indicated):
     https://www.thepaper.cn/detail/27007543
 [9] Sina Finance, report on 城市发展124号 (20 May 2026):
     https://finance.sina.com.cn/wm/2026-05-20/doc-inhyptai1702649.shtml
+[10] 债市观察, daily credit-news roundup, third-party WeChat archive
+     (21 May 2026; original account page not verified):
+     https://wxredian.com/art?id=0c414d547f2db1e546c27e6a8fb269bc
+[11] RTÉ, China's economic woes grow as trust firm misses payment
+     (16 August 2023; English):
+     https://www.rte.ie/news/business/2023/0816/1400054-chinas-economic-woes-grow-as-trust-firm-misses-payment/
+[12] National Financial Regulatory Administration, Trust Company
+     Management Measures (2025):
+     https://www.gov.cn/zhengce/202509/content_7041117.htm
+[13] Ministry of Finance, Accounting Standard for Business Enterprises
+     No. 22, Financial Instruments: Recognition and Measurement:
+     https://kjs.mof.gov.cn/zhengcefabu/201704/P020170406398225042083.pdf
 
 Best,
