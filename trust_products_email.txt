@@ -83,8 +83,8 @@ The trustee acts for the trust; it is not necessarily the project
 borrower. The bank and bond lines are comparisons, not evidence that
 the same company is party to all three instruments.
 
-**Experience and current examples.** Product-level distress is real,
-but names and roles matter:
+Experience and current examples: Product-level distress is real, but
+names and roles matter:
 
 • Poly: Caixin reported on 15 December 2026 that employees invested
   through internal nominees in Minsheng Trust's Zhicheng No. 322
@@ -96,10 +96,27 @@ but names and roles matter:
   nearly 83% of paid-in principal. That percentage is distributions
   relative to principal, not proof of the outstanding legal claim or
   the final recovery. This is a Poly-system employee investment
-  product; the report alone does not establish that Poly Developments
-  itself is the borrower or guarantor, that its public bonds defaulted,
-  or who legally owes the residual amount. Obtain the trust and project
-  documents before drawing those conclusions. [3]
+  product; Poly Developments is the listed company formerly known as
+  Poly Real Estate. The report alone does not establish that the
+  listed company itself is the borrower or guarantor, that its public
+  bonds defaulted, or who legally owes the residual amount. Obtain the
+  trust and project documents before drawing those conclusions. [3, 6]
+
+• Kunming LGFVs: in April 2024, Minmetals Capital disclosed delayed
+  payments on its subsidiary Minmetals Trust's Hengxin Guoxing 636,
+  657 and 659 products. Contemporary reporting linked them to Kunming
+  financing platforms as borrowers or guarantors and put the combined
+  product scale at approximately RMB650m. This establishes a
+  historical issue, not today's outstanding amount or a default by
+  Minmetals Capital or the local government. [7–8]
+
+• Xi'an: a May 2026 press report, citing a person familiar with the
+  matter, said Shandong Trust's City Development No. 124
+  (城市发展124号), which financed Xi'an City Wall Investment, was
+  extended by a beneficiary vote in 2024 and missed a revised May 2025
+  payment. We have not located the underlying notice or verified its
+  current resolution; this is a reported exposure, not a confirmed
+  current unpaid balance. [9]
 
 • Yunnan Trust's Yun Yong (云涌) series: a November 2026 report says
   the supply-chain trusts have been overdue since the 2019 Chengxing
@@ -133,7 +150,11 @@ This is a preliminary research note as at 21 December 2026, not a
 legal opinion. The Poly figure is a reported snapshot, not a verified
 current balance. Public reporting is incomplete; further named SOE/LGFV
 trust exposures require product-level confirmation. We have not
-independently reviewed the private product documentation.
+independently reviewed the private product documentation. Direct access
+to the source pages was unavailable in this environment, so the public
+sources below were assessed through indexed excerpts; their complete
+texts should be checked before reliance. We did not identify a
+verifiable relevant WeChat public-account article.
 
 Sources (Chinese unless indicated):
 [1] China Trust Law, regulator-hosted text, particularly Arts. 20–22,
@@ -151,5 +172,13 @@ Sources (Chinese unless indicated):
 [5] Broker research note, 2025年城投非标融资及信用舆情数据全览
     (2 February 2026):
     https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/823371067324/index.phtml
+[6] Poly Developments company name-change notice (2018):
+    https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600048&id=4767181
+[7] Minmetals Capital disclosure (12 April 2024):
+    https://static.cninfo.com.cn/finalpage/2024-04-12/1219586844.PDF
+[8] First Financial reporting reproduced by The Paper (April 2024):
+    https://www.thepaper.cn/detail/27007543
+[9] Sina Finance, report on 城市发展124号 (20 May 2026):
+    https://finance.sina.com.cn/wm/2026-05-20/doc-inhyptai1702649.shtml
 
 Best,
